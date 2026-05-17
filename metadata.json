@@ -1,0 +1,6 @@
+{
+  "name": "你的戀愛咖啡人格測驗",
+  "description": "九道戀愛題，測出你隱藏的戀愛體質。你是超甜系、初戀型、渣男系還是暈船系？",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
